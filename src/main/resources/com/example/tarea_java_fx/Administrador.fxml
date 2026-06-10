@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.tarea_java_fx.AdminController"
+      styleClass="root-container"
+      spacing="0" prefWidth="500" prefHeight="380">
+
+    <VBox styleClass="admin-header" alignment="CENTER">
+        <padding><Insets top="24" bottom="24"/></padding>
+        <Label text="Panel de Administrador" styleClass="panel-title"/>
+        <Label text="Bienvenido al sistema de administración" styleClass="panel-subtitle"/>
+    </VBox>
+
+    <VBox VBox.vgrow="ALWAYS" styleClass="panel-content" spacing="20">
+        <padding><Insets top="30" right="40" bottom="30" left="40"/></padding>
+
+        <Label fx:id="lblBienvenida"
+               text="Has iniciado sesión como Administrador."
+               styleClass="welcome-text" wrapText="true"/>
+
+        <VBox styleClass="content-placeholder" VBox.vgrow="ALWAYS" alignment="CENTER" spacing="8">
+            <Label text="Contenido del panel administrador aquí" styleClass="placeholder-text"/>
+            <Label text="Agrega aquí las funcionalidades del administrador" styleClass="placeholder-hint"/>
+        </VBox>
+
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <Button text="Salir"         onAction="#handleSalir"         styleClass="btn-secondary" prefWidth="100"/>
+            <Button text="Cerrar Sesión" onAction="#handleCerrarSesion"  styleClass="btn-admin"     prefWidth="140"/>
+        </HBox>
+    </VBox>
+</VBox>

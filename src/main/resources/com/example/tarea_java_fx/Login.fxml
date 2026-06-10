@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.tarea_java_fx.LoginController"
+      styleClass="root-container"
+      spacing="0" prefWidth="400" prefHeight="340">
+
+    <VBox styleClass="login-header" alignment="CENTER">
+        <padding><Insets top="22" bottom="22"/></padding>
+        <Label text="Login" styleClass="login-title"/>
+        <Label text="Sistema de Acceso" styleClass="login-subtitle"/>
+    </VBox>
+
+    <VBox styleClass="login-form" spacing="13">
+        <padding><Insets top="22" right="40" bottom="14" left="40"/></padding>
+
+        <VBox spacing="4">
+            <Label text="Usuario" styleClass="field-label"/>
+            <TextField fx:id="txtUsuario" promptText="Ingrese su usuario" styleClass="input-field"/>
+        </VBox>
+
+        <VBox spacing="4">
+            <Label text="Contraseña" styleClass="field-label"/>
+            <PasswordField fx:id="txtContrasena" promptText="Ingrese su contraseña" styleClass="input-field"/>
+        </VBox>
+
+        <VBox spacing="4">
+            <Label text="Rol" styleClass="field-label"/>
+            <ComboBox fx:id="cmbRol" maxWidth="Infinity" styleClass="combo-field"/>
+        </VBox>
+
+        <Label fx:id="lblError" styleClass="error-label" wrapText="true"/>
+
+        <HBox spacing="10" alignment="CENTER_RIGHT">
+            <padding><Insets top="4"/></padding>
+            <Button text="Salir"    onAction="#handleSalir"    styleClass="btn-secondary" prefWidth="100"/>
+            <Button text="Ingresar" onAction="#handleIngresar" styleClass="btn-primary"   prefWidth="120"/>
+        </HBox>
+    </VBox>
+</VBox>
